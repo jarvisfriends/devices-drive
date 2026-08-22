@@ -18,8 +18,8 @@ short list is explainable. SMART health/temperatures are on the roadmap.
 ```console
 $ devices-drive
 $ devices-drive --level detailed --every 1   # watch I/O rates
-$ devices-drive --tui
-$ devices-drive --web :8080
+$ devices-drive tui
+$ devices-drive web :8080
 ```
 
 MIT — see [LICENSE](LICENSE).
