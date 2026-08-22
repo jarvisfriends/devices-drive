@@ -11,7 +11,7 @@ import (
 	"github.com/jarvisfriends/devices-common/cli"
 	"github.com/jarvisfriends/devices-common/tui"
 
-	drive "github.com/jarvisfriends/devices-drive"
+	"github.com/jarvisfriends/devices-drive/drive"
 )
 
 // version is stamped by goreleaser via -ldflags "-X main.version=...".
