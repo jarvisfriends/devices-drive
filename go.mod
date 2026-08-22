@@ -1,6 +1,6 @@
 module github.com/jarvisfriends/devices-drive
 
-go 1.27.0
+go 1.27
 
 require (
 	github.com/jarvisfriends/devices-common v0.3.0
